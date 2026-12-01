@@ -31,9 +31,9 @@
     "wlipsync": "1.3.1"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
+    "@vitejs/plugin-vue": "^6.0.11",
     "electron": "45.2.1",
-    "vite": "^8.3.5"
+    "vite": "^8.4.0"
   },
   "imports": {
     "#motion": "./src/motion/music-motion-simulator.mjs",
